@@ -21,18 +21,25 @@ I build **agent integrations, AI developer tools, and full-stack products**, and
 
 ### Experience
 
-- **[Corsair](https://github.com/corsairdev/corsair)** (YC W25) · SWE Intern · Jul 2026 – now · remote
-  - **[37 merged PRs](https://github.com/search?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged+org%3Acorsairdev&type=pullrequests)** across corsair & finch · reviewed PRs from **150+ contributors**
-  - **10 plugins** · WhatsApp, Workday, Salesforce, Databricks, Ollama, Canvas LMS, Google Maps, Filevine, Reducto, GMI Cloud · plus an OCR web service
-  - PR checks, plugin validation gates & Jest across the monorepo · fixed cyclic deps that broke CI
-- **[GMI Cloud](https://www.gmicloud.ai/)** · Clouder Ambassador · built [consensus-review](https://x.com/Dhirender_0001/status/2116263766795124956) on GMI inference · [GMI plugin for Corsair](https://github.com/corsairdev/corsair/pull/1960)
-
+- **[Corsair](https://corsair.dev/)** (YC W25) · Software Engineer · Oct 2026 – now · remote
+  - **Built pm and crm**, Corsair's own takes on Linear and Attio · API-only, built for agents · 85 operations tested against the live API
+  - **GitHub ↔ pm sync** · PRs link to issues, move them on review & merge, and comment back
+  - **30+ more integration plugins** for a 15k-star platform · Apollo, Clay, Reducto, Filevine, Linkup, Paperform & more
+  - **Reviewed 180+ PRs** from **150+ contributors** and wrote the claim rules they follow
+- **[Corsair](https://corsair.dev/)** (YC W25) · SWE Intern · Jul – Sep 2026 · remote
+  - **The CI every plugin goes through** · PR checks & code quality [#268](https://github.com/corsairdev/corsair/pull/268), fixed cyclic deps that broke CI [#276](https://github.com/corsairdev/corsair/pull/276), plugin validation gate & one Jest setup [#278](https://github.com/corsairdev/corsair/pull/278) [#290](https://github.com/corsairdev/corsair/pull/290), faster docs-only PRs [#1248](https://github.com/corsairdev/corsair/pull/1248)
+  - **7 integration plugins** · WhatsApp, Ollama, Databricks, Google Maps, Workday, Canvas LMS & Salesforce
+  - **Claim limits for contributors** · two open integrations per person [#813](https://github.com/corsairdev/corsair/pull/813) [#826](https://github.com/corsairdev/corsair/pull/826)
+  - [All merged Corsair PRs](https://github.com/search?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged+org%3Acorsairdev&type=pullrequests)
+- **[Factory](https://factory.ai/)** · Guild Member
+- **[GMI Cloud](https://www.gmicloud.ai/)** · Ambassador · Sep 2026 – now · built [consensus-review](https://x.com/Dhirender_0001/status/2116263766795124956) on GMI inference · [GMI plugin for Corsair](https://github.com/corsairdev/corsair/pull/1960)
+- **[hyperSprint 2026](https://github.com/Dhirenderchoudhary/Hyperdart_hackathon)** · Winner · search that answers questions about GitHub commits & repo activity
 ### Open Source
 
-- **[162 merged PRs](https://github.com/search?q=author%3ADhirenderchoudhary+is%3Apr+is%3Amerged+-user%3ADhirenderchoudhary&type=pullrequests)** across **26 repos** · **183 PRs reviewed**
+- **[195 merged PRs](https://dhirenderchoudhary.com/opensource/)** across **16 orgs** · nanocoder, InferiaLLM, Learning Unlimited, OpenPrinting, RealDevSquad, braidpool, NVIDIA, OpenROAD & CNCF Volcano
 - **[Nanocoder](https://github.com/Nano-Collective/nanocoder/pulls?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged)** · **50 PRs** · top contributor · semantic memory, local web mode & [OS sandbox for execute_bash](https://github.com/Nano-Collective/nanocoder/pull/1067) · also [nanotune](https://github.com/Nano-Collective/nanotune) & [prompt-scrubber](https://github.com/Nano-Collective/prompt-scrubber)
 - **[ESP-Website](https://github.com/learning-unlimited/ESP-Website/pulls?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged)** · **19 PRs** · GSoC 2026 org · [admin page for Stripe refunds](https://github.com/learning-unlimited/ESP-Website/pull/4221)
-- **[InferiaLLM](https://github.com/InferiaAI/InferiaLLM/pulls?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged)** · **14 PRs**
+- **[InferiaLLM](https://github.com/InferiaAI/InferiaLLM/pulls?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged)** · **14 PRs** · [workflow canvas for chaining models](https://github.com/InferiaAI/InferiaLLM/pull/429)
 - **[Real Dev Squad](https://github.com/search?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged+org%3ARealDevSquad&type=pullrequests)** · **9 PRs** · OOO request workflow, API & UI
 - **[cups-filters](https://github.com/OpenPrinting/cups-filters/pulls?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged)** · **4 PRs** · foomatic-rip hardening · [#744](https://github.com/OpenPrinting/cups-filters/pull/744)
 - **[lucid browser](https://github.com/lucid-softworks/browser/pulls?q=is%3Apr+author%3ADhirenderchoudhary+is%3Amerged)** · **4 PRs** · DOM spec fixes
@@ -41,13 +48,14 @@ I build **agent integrations, AI developer tools, and full-stack products**, and
 
 ### Projects
 
+- **[GitHub Backup](https://githubbackup.dhirenderchoudhary.com/)** · every branch, tag & note to S3, R2 or Google Drive, keys never leave your machine
 - **[JIITSphere](https://www.jiitsphere.com/)** · one app for 4–5 JIIT portals · **500+ daily users**
 - **[PRD Army](https://prdarmy.dhirenderchoudhary.com/)** · idea → PRD → tasks → PR audit, synced with GitHub
-- **[Zero Inbox](https://www.zeroinbox.fun)** · Gmail, Calendar & AI agents in one inbox
+- **[Zero Inbox](https://www.zeroinbox.fun)** · Gmail, Calendar, Drive & GitHub with AI agents in one inbox
 - **[Konoha Forma](https://konoha-forma.dhirenderchoudhary.com/)** · drag-and-drop form builder on the T3 stack
-- **[Unmarkk](https://github.com/Dhirenderchoudhary/unmarkk)** · strips metadata & AI provenance, fully local
+- **[Unmarkk](https://github.com/Dhirenderchoudhary/unmarkk)** · strips metadata & AI provenance, fully local · [`@unmarkk/cli`](https://www.npmjs.com/package/@unmarkk/cli)
 - **[Kapat](https://github.com/Dhirenderchoudhary/Kapat)** · AI risk manager that catches fraud rings
 
 ### Stack
 
-TypeScript · JavaScript · Python · React · Next.js · Node.js · Tailwind · PostgreSQL · Docker
+TypeScript · JavaScript · Python · Java · React · Next.js · Tailwind · Node.js · Express · tRPC · PostgreSQL · MongoDB · Redis · Prisma · Drizzle · AWS · Docker · GitHub Actions · Jest · Playwright
